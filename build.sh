@@ -59,4 +59,4 @@ cd ../
 
 }
 
-build ; exit
+build; exit
