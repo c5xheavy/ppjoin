@@ -24,3 +24,9 @@ sudo ./deps.sh
 ```bash
 ./stop.sh
 ```
+
+## Build ssjoin
+
+```bash
+./build_ssjoin.sh
+```

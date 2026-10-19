@@ -18,7 +18,8 @@ rm -rf build-release/
 rm -rf build-release-prefix/
 
 
-wget --no-verbose --show-progress --timestamping https://ftp.postgresql.org/pub/source/v18.6/postgresql-18.6.tar.gz
+wget --inet4-only --tries=3 --timeout=10 --no-verbose --show-progress --timestamping \
+     https://ftp.postgresql.org/pub/source/v18.6/postgresql-18.6.tar.gz
 
 sha256sum --check <<< '983ee554ec53dbeb9b70797bef9fcf4e67e117e7e48ca1463cc80b3ff8e8ff3f  postgresql-18.6.tar.gz'
 

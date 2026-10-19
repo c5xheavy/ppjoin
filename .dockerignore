@@ -10,6 +10,9 @@ build-release-prefix/
 pgsql-release/
 releaselog
 
+ssjoin-0.6.tar.xz
+ssjoin-0.6/
+
 .git/
 .dockerignore
 .gitignore

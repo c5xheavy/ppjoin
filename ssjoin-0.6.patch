@@ -1,0 +1,24 @@
+diff --git a/ssjoin-0.6/data.h b/ssjoin-0.6/data.h
+index daedd58..50a6edd 100644
+--- a/ssjoin-0.6/data.h
++++ b/ssjoin-0.6/data.h
+@@ -26,6 +26,7 @@
+ #include <climits>
+ #include <ostream>
+ #include <fstream>
++#include <tr1/functional>
+ #include "sparsehash/dense_hash_map"
+ #include "classes.h"
+ 
+diff --git a/ssjoin-0.6/template_unroll.h b/ssjoin-0.6/template_unroll.h
+index 8fe7bf4..d6de041 100644
+--- a/ssjoin-0.6/template_unroll.h
++++ b/ssjoin-0.6/template_unroll.h
+@@ -19,6 +19,7 @@
+  * along with set_sim_join.  If not, see <http://www.gnu.org/licenses/>.
+  */
+ 
++#include <boost/mpl/vector.hpp>
+ #include <boost/mpl/vector/vector10.hpp>
+ #include <boost/type_traits/is_same.hpp>
+ #include <boost/mpl/for_each.hpp>
