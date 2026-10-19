@@ -30,3 +30,9 @@ sudo ./deps.sh
 ```bash
 ./build_ssjoin.sh
 ```
+
+## Fetch ssjoin scripts
+
+```bash
+./fetch_ssjoin_scripts.sh
+```

@@ -12,6 +12,7 @@ releaselog
 
 ssjoin-0.6.tar.xz
 ssjoin-0.6/
+ssjoin-scripts/
 
 .git/
 .dockerignore
