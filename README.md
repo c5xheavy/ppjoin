@@ -36,3 +36,9 @@ sudo ./deps.sh
 ```bash
 ./fetch_ssjoin_scripts.sh
 ```
+
+## Fetch enron dataset
+
+```bash
+./fetch_enron.sh
+```

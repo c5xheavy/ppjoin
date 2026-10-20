@@ -13,3 +13,6 @@ releaselog
 ssjoin-0.6.tar.xz
 ssjoin-0.6/
 ssjoin-scripts/
+
+enron.format(data+query).tar.gz
+datasets/
