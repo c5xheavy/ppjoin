@@ -42,3 +42,10 @@ sudo ./deps.sh
 ```bash
 ./fetch_enron.sh
 ```
+
+## Load enron dataset
+
+```bash
+build-debug-prefix/bin/psql -p 5432 -d postgres -f load_enron.sql
+build-release-prefix/bin/psql -p 5433 -d postgres -f load_enron.sql
+```
