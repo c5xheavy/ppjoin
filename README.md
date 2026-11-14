@@ -56,3 +56,10 @@ build-release-prefix/bin/psql -p 5433 -d postgres -f load_enron.sql
 build-debug-prefix/bin/psql -p 5432 -d postgres -f load_enron_query.sql
 build-release-prefix/bin/psql -p 5433 -d postgres -f load_enron_query.sql
 ```
+
+## Run naive native sql similarity join on enron query dataset with `0.8` threshold
+
+```bash
+build-debug-prefix/bin/psql -p 5432 -d postgres -f naive_native_sql_similarity_join.sql
+build-release-prefix/bin/psql -p 5433 -d postgres -f naive_native_sql_similarity_join.sql
+```
