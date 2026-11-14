@@ -40,6 +40,10 @@ make -j"$(nproc)"
 make check
 make install
 
+make -C contrib/intarray -j"$(nproc)"
+make -C contrib/intarray check
+make -C contrib/intarray install
+
 cd ../
 
 
@@ -55,6 +59,10 @@ cd build-release/
 make -j"$(nproc)"
 make check
 make install
+
+make -C contrib/intarray -j"$(nproc)"
+make -C contrib/intarray check
+make -C contrib/intarray install
 
 cd ../
 

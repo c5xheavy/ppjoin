@@ -78,3 +78,10 @@ ssjoin-0.6/build/set_sim_join --algorithm ppjoin --threshold 0.7999999 --input d
 build-debug-prefix/bin/psql -p 5432 -d postgres -f import_ssjoin.sql
 build-release-prefix/bin/psql -p 5433 -d postgres -f import_ssjoin.sql
 ```
+
+## Run naive intarray similarity join on enron query dataset with `0.8` threshold
+
+```bash
+build-debug-prefix/bin/psql -p 5432 -d postgres -f naive_intarray_similarity_join.sql
+build-release-prefix/bin/psql -p 5433 -d postgres -f naive_intarray_similarity_join.sql
+```
