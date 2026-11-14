@@ -85,3 +85,10 @@ build-release-prefix/bin/psql -p 5433 -d postgres -f import_ssjoin.sql
 build-debug-prefix/bin/psql -p 5432 -d postgres -f naive_intarray_similarity_join.sql
 build-release-prefix/bin/psql -p 5433 -d postgres -f naive_intarray_similarity_join.sql
 ```
+
+## Import ssjoin result on enron query dataset and compare with naive intarray
+
+```bash
+build-debug-prefix/bin/psql -p 5432 -d postgres -f compare_ssjoin_with_intarray.sql
+build-release-prefix/bin/psql -p 5433 -d postgres -f compare_ssjoin_with_intarray.sql
+```
