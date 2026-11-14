@@ -71,3 +71,10 @@ build-release-prefix/bin/psql -p 5433 -d postgres -f naive_native_sql_similarity
 ```bash
 ssjoin-0.6/build/set_sim_join --algorithm ppjoin --threshold 0.7999999 --input datasets/enron/enron.format.query --whitespace --result enron.format.query.result.txt
 ```
+
+## Import ssjoin result on enron query dataset and compare with naive native sql
+
+```bash
+build-debug-prefix/bin/psql -p 5432 -d postgres -f import_ssjoin.sql
+build-release-prefix/bin/psql -p 5433 -d postgres -f import_ssjoin.sql
+```
