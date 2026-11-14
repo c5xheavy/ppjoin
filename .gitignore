@@ -16,3 +16,5 @@ ssjoin-scripts/
 
 enron.format(data+query).tar.gz
 datasets/
+
+enron.format.query.result.txt

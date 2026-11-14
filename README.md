@@ -63,3 +63,11 @@ build-release-prefix/bin/psql -p 5433 -d postgres -f load_enron_query.sql
 build-debug-prefix/bin/psql -p 5432 -d postgres -f naive_native_sql_similarity_join.sql
 build-release-prefix/bin/psql -p 5433 -d postgres -f naive_native_sql_similarity_join.sql
 ```
+
+## Run ssjoin on enron query dataset with `0.8` threshold
+
+`0.7999999` threshold instead of `0.8` because of rounding
+
+```bash
+ssjoin-0.6/build/set_sim_join --algorithm ppjoin --threshold 0.7999999 --input datasets/enron/enron.format.query --whitespace --result enron.format.query.result.txt
+```
